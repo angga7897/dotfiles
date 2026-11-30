@@ -13,5 +13,5 @@ dbus-update-activation-environment --all &
 /usr/lib/polkit-gnome/polkit-gnome-authentication-agent-1 &
 
 
-#exec dbus-run-session dwm
-exec dwm
+exec dbus-run-session dwm
+#exec dwm
