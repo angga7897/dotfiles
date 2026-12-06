@@ -1,12 +1,12 @@
 *{
     font-family: CaskaydiaCove Nerd Font Propo;
-    font-size: 14px;
+    font-size: 13px;
 }
 
 @define-color base rgba(0, 0, 0, 0.8);
 @define-color text rgb(198, 208, 245);
 @define-color button rgb(81, 87, 109);
-@define-color active rgb(131, 139, 167);
+@define-color active rgba(198, 208, 245, 0.8);
 @define-color accent rgb(198, 208,245);
 @define-color green rgb(186, 187, 241);
 @define-color border rgb(98, 104, 128);
@@ -17,7 +17,7 @@ window#waybar.empty { background-color: @base; }
 		padding: 0px 5px;
 		margin: 1px 1px}
 #workspaces button {
-    	color: @button;
+    	color: @active;
       	padding: 0px 5px;
 	margin: 1px 2px;
 	min-width: 0px;

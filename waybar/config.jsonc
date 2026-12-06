@@ -176,7 +176,7 @@
 	"menu-actions": {
 	"shutdown": "systemctl poweroff",
 	"reboot": "systemctl reboot",
-	"lock": "swaylock",
+	"lock": "hyprlock",
 	"log out": "loginctl terminate-user $USER",
 	"hibernate": "systemctl hibernate"}
 	//"on-click": "wlogout"
