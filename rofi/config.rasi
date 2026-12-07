@@ -35,7 +35,7 @@ mainbox {
 }
 
 inputbar {
-    children:["prompt"];
+    children:["prompt","entry"];
     padding: 5px;
     spacing: 5px;
     background-color: transparent;
@@ -49,7 +49,7 @@ prompt {
     background-color: transparent;
   }
 entry {
-    placeholder: "Search...";
+    placeholder: "";
     background-color: transparent;
     text-color: @fg;
     padding: 5px;
