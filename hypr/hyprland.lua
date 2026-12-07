@@ -79,13 +79,11 @@ hl.permission("/usr/(lib|libexec|lib64)/xdg-desktop-portal-hyprland", "screencop
 hl.config({
 	general = {
 		gaps_in = 5,
-		gaps_out = 10,
-
+		gaps_out = 5,
 		border_size = 3,
-
 		col = {
-			active_border = "rgba(e59a6fee)",
-			inactive_border = "rgba(595959aa)",
+			active_border = "rgb(122, 162, 247)",
+			inactive_border = "rgb(89, 89, 89)",
 		},
 
 		-- Set to true to enable resizing windows by clicking and dragging on borders and gaps
@@ -103,10 +101,10 @@ hl.config({
 
 		-- Change transparency of focused and unfocused windows
 		active_opacity = 1.0,
-		inactive_opacity = 1.0,
+		inactive_opacity = 0.8,
 
 		shadow = {
-			enabled = true,
+			enabled = false,
 			range = 4,
 			render_power = 3,
 			color = 0xee1a1a1a,
@@ -375,7 +373,7 @@ hl.window_rule({
 
 hl.window_rule({
 	name = "vlc",
-	match = { class = "vlc" },
+	match = { class = "Vlc" },
 	workspace = "4",
 	float = false,
 	no_focus = false,

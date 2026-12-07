@@ -1,6 +1,6 @@
 configuration {
     show-icons: true;
-    icon-theme: "dracula-icons";
+    icon-theme: "papirus";
     display-drun: "Aplikasi";
     font: "CaskaydiaCove Nerd Font 12";
 }
@@ -8,13 +8,15 @@ configuration {
 listview {
     lines: 5;
     spacing: 5px;
-    background-color: @bg;
+    background-color: transparent;
+    scrollbar: false;
+    border: 0;
 }
 
 * {
-    bg:       #000000;
-    fg:       #ffffff;
-    accent:   #7aa2f7;
+    bg:       rgba(0, 0, 0, 0.8);
+    fg:       rgb(255, 255, 255);
+    accent:   rgba(122, 162, 247, 0.7);
     background-color: @bg;
     text-color: @fg;
 }
@@ -23,19 +25,21 @@ window {
     background-color: @bg;
     border: 3px;
     border-color: @accent;
-    width: 40%;
+    width: 35%;
     border-radius: 5px;
 }
 
 mainbox {
     background-color: transparent;
+    margin: 5px;
 }
 
 inputbar {
-    childern:["prompt,entry"];
-    padding: 8px;
-    spacing:10px;
+    children:["prompt"];
+    padding: 5px;
+    spacing: 5px;
     background-color: transparent;
+    show-separator: false;
 }
 
 prompt {
@@ -48,21 +52,22 @@ entry {
     placeholder: "Search...";
     background-color: transparent;
     text-color: @fg;
-    padding: 8px;
+    padding: 5px;
     expand: true;
     vertical-align: 0.5;
     }
 
 
 element {
-    padding: 8px;
+    padding: 5px;
     orientation: horizontal;
     border-color:@accent;
     background-color: transparent;
+    spacing: 10px;
 }
 
 element-text {
-      background-color:            inherit;
+      background-color:            transparent;
       text-color:                  inherit;
       cursor:                      inherit;
   }
