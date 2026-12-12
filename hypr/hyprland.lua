@@ -31,11 +31,12 @@ local menu = "rofi -show drun -show-icons"
 --
 hl.on("hyprland.start", function()
 	hl.exec_cmd("/home/utun/.config/waybar/waybar.sh")
-	hl.exec_cmd("/opt/MisterDownloadManager-0.5.2-linux-x86_64/misterdownloadmanager /startup")
+	--hl.exec_cmd("/opt/MisterDownloadManager-0.5.2-linux-x86_64/misterdownloadmanager /startup")
 	hl.exec_cmd("swaybg -i /home/utun/.config/hypr/wallpaper.jpg -m fill")
 	--hl.exec_cmd("mpvpaper -p -o 'loop' eDP-1 /home/utun/.config/hypr/wallpaper.mp4")
 	hl.exec_cmd("nm-applet")
 	hl.exec_cmd("blueman-applet")
+	hl.exec_cmd("ABDownloadManager --background")
 	hl.exec_cmd("dunstrc")
 	hl.exec_cmd("/home/utun/.config/hypr/scripts/swayidle.sh")
 end)
@@ -266,6 +267,7 @@ hl.bind(mainMod .. " + down", hl.dsp.focus({ direction = "down" }))
 hl.bind(mainMod .. " + SHIFT + Return", hl.dsp.layout("swapwithmaster master"))
 hl.bind(mainMod .. " + SHIFT + W", hl.dsp.exec_cmd("~/.config/waybar/waybar.sh"))
 hl.bind("Print", hl.dsp.exec_cmd("~/.config/hypr/scripts/hyprshot.sh"), { locked = true, repeting = true })
+hl.bind(secondMod .. " + X", hl.dsp.exec_cmd("wlogout"), { locked = true, repeting = true })
 
 -- Switch workspaces with mainMod + [0-9]
 -- Move active window to a workspace with mainMod + SHIFT + [0-9]
@@ -373,7 +375,7 @@ hl.window_rule({
 
 hl.window_rule({
 	name = "vlc",
-	match = { class = "Vlc" },
+	match = { class = "mpv" },
 	workspace = "4",
 	float = false,
 	no_focus = false,
